@@ -5,7 +5,7 @@ Marketplace de compra, venda e empréstimo de itens.
 Aplicação web feita com **Streamlit** e **PostgreSQL (Supabase)** para o Trabalho de Banco de Dados II (Parte 1),
 sobre o banco de dados modelado em Banco de Dados I.
 
-**Link da aplicação:** _(cole aqui o link do Streamlit Community Cloud)_
+**Link da aplicação:** [_Brechó Unesp_](https://brechounespfac-mongo.streamlit.app/)
 
 ## Para que serve
 
